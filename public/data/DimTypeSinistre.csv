@@ -1,0 +1,9 @@
+﻿TypeSinistreKey,TypeSinistre,Categorie
+1,Accident,Standard
+2,Vol,Standard
+3,Incendie,Standard
+4,Catastrophe Naturelle,Standard
+5,Bris de glace,Standard
+6,Décès,Standard
+7,Hospitalisation,Standard
+8,Responsabilité Civile,Standard

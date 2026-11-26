@@ -1,0 +1,19 @@
+﻿AgenceKey,NomAgence,Ville,Gouvernorat,DateOuverture,NombreEmployes,Responsable,ScorePerformance
+1,Agence Tunis Centre,Tunis,Tunis,2012-12-14,22,Mourad Mansour,98
+2,Agence Ariana,Ariana,Ariana,2018-09-25,11,Hichem Brahim,76.0
+3,Agence Sousse Littoral,Sousse,Sousse,2008-06-17,20,Kais Rached,93.1
+4,Agence Sfax Nord,Sfax,Sfax,2005-08-11,17,Meriem Nasri,90.9
+5,Agence Nabeul,Nabeul,Nabeul,2015-11-09,19,Fatma Jaziri,80.2
+6,Agence Bizerte,Bizerte,Bizerte,2008-02-20,24,Khalil Cherif,73.7
+7,Agence Monastir,Monastir,Monastir,2013-10-16,26,Hamza Mansouri,77.7
+8,Agence Gabes,Gabes,Gabes,2004-08-19,15,Hela Masmoudi,66.6
+9,Agence Gafsa,Gafsa,Gafsa,2003-04-16,5,Marwen Mokhtar,72.5
+10,Agence Kairouan,Kairouan,Kairouan,2002-07-21,16,Nadia Ferjani,62.9
+11,Agence Ben Arous,Ben Arous,Ben Arous,2004-04-26,20,Fatma Khalfallah,84.9
+12,Agence Manouba,Manouba,Manouba,2003-08-01,7,Walid Ben Salah,87.2
+13,Agence Mahdia,Mahdia,Mahdia,2019-11-20,21,Amine Ben Youssef,78.0
+14,Agence Jendouba,Jendouba,Jendouba,2010-09-07,21,Sami Brahim,68.6
+15,Agence Kasserine,Kasserine,Kasserine,2012-01-12,11,Mourad Trabelsi,63.4
+16,Agence Medenine,Medenine,Medenine,2006-11-25,19,Maher Haddad,69.4
+17,Agence Tataouine,Tataouine,Tataouine,2003-02-08,19,Nassim Zouari,56.4
+18,Agence Sidi Bouzid,Sidi Bouzid,Sidi Bouzid,2001-01-11,21,Sami Saidi,71.6

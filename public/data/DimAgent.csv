@@ -1,0 +1,251 @@
+﻿AgentKey,Nom,Prenom,Sexe,DateEmbauche,AgenceKey,Agence,Gouvernorat,Salaire,Commission,ObjectifMensuel,Titre,StatutAgent
+1,Slama,Anis,M,2024-07-28,16,Agence Medenine,Medenine,2731,0.04,36915,Conseiller,Actif
+2,Chebbi,Sofiene,M,2025-12-15,8,Agence Gabes,Gabes,1208,0.063,35238,Agent commercial,Actif
+3,Kefi,Riadh,M,2017-06-25,3,Agence Sousse Littoral,Sousse,3237,0.055,42947,Chargé de clientèle,Actif
+4,Boughattas,Mohamed,M,2011-02-21,16,Agence Medenine,Medenine,1889,0.069,42391,Conseiller,Actif
+5,Khelifi,Mouna,F,2025-04-05,9,Agence Gafsa,Gafsa,2128,0.074,28932,Responsable commercial,Actif
+6,Dridi,Sofiene,M,2023-01-21,1,Agence Tunis Centre,Tunis,2627,0.061,45990,Chargé de clientèle,Actif
+7,Khalfallah,Nabil,M,2008-09-22,14,Agence Jendouba,Jendouba,1972,0.062,33605,Agent commercial,Actif
+8,Kefi,Nassim,M,2019-12-15,1,Agence Tunis Centre,Tunis,2385,0.065,46019,Chargé de clientèle,Actif
+9,Boughattas,Kais,M,2017-10-07,10,Agence Kairouan,Kairouan,1395,0.063,24676,Conseiller,Actif
+10,Nasri,Nadia,F,2014-10-20,8,Agence Gabes,Gabes,1688,0.066,30235,Conseiller,Actif
+11,Nasri,Amine,M,2020-06-09,16,Agence Medenine,Medenine,2540,0.052,28931,Agent commercial,Actif
+12,Saad,Nassim,M,2017-07-14,6,Agence Bizerte,Bizerte,1539,0.07,37511,Conseiller,Actif
+13,Mansouri,Chaima,F,2009-03-10,13,Agence Mahdia,Mahdia,2046,0.09,41855,Agent commercial,Actif
+14,Mansouri,Mouna,F,2011-07-29,8,Agence Gabes,Gabes,2304,0.066,26791,Chargé de clientèle,Actif
+15,Zouari,Asma,F,2009-05-03,14,Agence Jendouba,Jendouba,2124,0.051,30273,Conseiller,Actif
+16,Boughattas,Moez,M,2016-11-27,7,Agence Monastir,Monastir,1873,0.078,38427,Responsable commercial,Actif
+17,Khelifi,Hanen,F,2009-07-25,5,Agence Nabeul,Nabeul,2584,0.081,31746,Responsable commercial,Actif
+18,Hassen,Amel,F,2024-09-15,3,Agence Sousse Littoral,Sousse,3098,0.086,39371,Agent commercial,Actif
+19,Zouari,Mohamed,M,2017-05-16,2,Agence Ariana,Ariana,2334,0.069,40275,Conseiller,Actif
+20,Jemai,Seif,M,2015-01-14,18,Agence Sidi Bouzid,Sidi Bouzid,1653,0.057,25241,Conseiller,Actif
+21,Haddad,Fatma,F,2024-01-02,4,Agence Sfax Nord,Sfax,2713,0.085,37574,Agent commercial,Actif
+22,Hassen,Moez,M,2008-05-27,4,Agence Sfax Nord,Sfax,2193,0.063,37907,Chargé de clientèle,Actif
+23,Boughattas,Chaima,F,2024-05-24,16,Agence Medenine,Medenine,1993,0.065,30985,Chargé de clientèle,Actif
+24,Zouari,Wassim,M,2019-03-23,11,Agence Ben Arous,Ben Arous,2000,0.044,29058,Agent commercial,Actif
+25,Mokhtar,Yasmine,F,2024-11-24,8,Agence Gabes,Gabes,2152,0.067,29451,Chargé de clientèle,Actif
+26,Cherif,Amel,F,2012-08-06,3,Agence Sousse Littoral,Sousse,1873,0.093,44518,Responsable commercial,Actif
+27,Bouzid,Aymen,M,2023-02-02,8,Agence Gabes,Gabes,2193,0.062,32239,Responsable commercial,Actif
+28,Khalfallah,Sarra,F,2009-09-21,18,Agence Sidi Bouzid,Sidi Bouzid,1653,0.062,23012,Chargé de clientèle,Actif
+29,Bouzid,Walid,M,2013-09-19,10,Agence Kairouan,Kairouan,1390,0.071,33803,Chargé de clientèle,Actif
+30,Ben Amor,Moez,M,2010-02-12,15,Agence Kasserine,Kasserine,1270,0.075,31728,Chargé de clientèle,Actif
+31,Rached,Sami,M,2009-06-06,10,Agence Kairouan,Kairouan,1612,0.061,29303,Conseiller,Actif
+32,Khalfallah,Mourad,M,2021-12-26,16,Agence Medenine,Medenine,1200,0.074,25446,Conseiller,Actif
+33,Gharbi,Marwen,M,2010-10-21,11,Agence Ben Arous,Ben Arous,2813,0.064,33406,Chargé de clientèle,Actif
+34,Brahim,Nassim,M,2019-06-08,13,Agence Mahdia,Mahdia,1633,0.084,29900,Conseiller,Actif
+35,Mansouri,Sofiene,M,2009-08-12,5,Agence Nabeul,Nabeul,2127,0.052,20396,Responsable commercial,Actif
+36,Brahim,Ahmed,M,2019-03-15,11,Agence Ben Arous,Ben Arous,2135,0.062,33432,Responsable commercial,Actif
+37,Ben Youssef,Nour,F,2016-12-25,10,Agence Kairouan,Kairouan,2088,0.059,26129,Chargé de clientèle,Actif
+38,Rached,Oussama,M,2025-06-09,9,Agence Gafsa,Gafsa,3019,0.084,33228,Conseiller,Actif
+39,Bouzid,Khalil,M,2017-02-27,17,Agence Tataouine,Tataouine,1849,0.055,19843,Responsable commercial,Actif
+40,Nasri,Nadia,F,2014-11-14,1,Agence Tunis Centre,Tunis,3015,0.084,51179,Conseiller,Actif
+41,Khalfallah,Amel,F,2024-02-09,18,Agence Sidi Bouzid,Sidi Bouzid,1573,0.04,36834,Chargé de clientèle,Actif
+42,Ben Salah,Kais,M,2025-06-22,12,Agence Manouba,Manouba,3545,0.082,26339,Agent commercial,Actif
+43,Jaziri,Bilel,M,2008-07-05,1,Agence Tunis Centre,Tunis,2384,0.046,45025,Conseiller,Actif
+44,Hassen,Farouk,M,2018-12-07,9,Agence Gafsa,Gafsa,2319,0.073,46782,Responsable commercial,Actif
+45,Brahim,Walid,M,2017-10-27,3,Agence Sousse Littoral,Sousse,2902,0.078,27507,Conseiller,Actif
+46,Boughattas,Aymen,M,2017-05-08,10,Agence Kairouan,Kairouan,1801,0.084,37440,Chargé de clientèle,Actif
+47,Mbarek,Saber,M,2018-02-16,3,Agence Sousse Littoral,Sousse,2695,0.069,44117,Conseiller,Actif
+48,Ferjani,Mohamed,M,2020-10-11,7,Agence Monastir,Monastir,2132,0.055,47056,Conseiller,Actif
+49,Gharbi,Amine,M,2015-04-14,5,Agence Nabeul,Nabeul,2420,0.07,45535,Agent commercial,Actif
+50,Bouzid,Sami,M,2015-12-02,10,Agence Kairouan,Kairouan,1725,0.04,29102,Conseiller,Actif
+51,Kefi,Nabil,M,2024-06-23,18,Agence Sidi Bouzid,Sidi Bouzid,2055,0.072,39618,Conseiller,Actif
+52,Mansouri,Oussama,M,2019-08-12,16,Agence Medenine,Medenine,1937,0.062,41561,Conseiller,Actif
+53,Khalfallah,Riadh,M,2009-06-11,3,Agence Sousse Littoral,Sousse,2662,0.082,52056,Responsable commercial,Actif
+54,Mansour,Fatma,F,2021-03-20,3,Agence Sousse Littoral,Sousse,3054,0.073,45548,Responsable commercial,Actif
+55,Trabelsi,Oussama,M,2014-07-13,9,Agence Gafsa,Gafsa,1675,0.101,29867,Responsable commercial,Actif
+56,Mansouri,Seif,M,2012-02-01,3,Agence Sousse Littoral,Sousse,2738,0.107,44721,Chargé de clientèle,Actif
+57,Mokhtar,Oussama,M,2024-10-24,12,Agence Manouba,Manouba,2195,0.065,32306,Chargé de clientèle,Actif
+58,Mokhtar,Seif,M,2016-01-17,3,Agence Sousse Littoral,Sousse,2529,0.061,27801,Responsable commercial,Actif
+59,Trabelsi,Farouk,M,2008-01-20,10,Agence Kairouan,Kairouan,1477,0.077,32708,Agent commercial,Actif
+60,Boukhris,Ahmed,M,2008-12-09,2,Agence Ariana,Ariana,2983,0.046,42470,Chargé de clientèle,Actif
+61,Aoun,Aida,F,2023-09-29,2,Agence Ariana,Ariana,2150,0.065,44848,Responsable commercial,Actif
+62,Mokhtar,Ahmed,M,2023-10-12,13,Agence Mahdia,Mahdia,1755,0.054,36732,Conseiller,Actif
+63,Haddad,Farouk,M,2020-07-15,16,Agence Medenine,Medenine,2277,0.071,38944,Responsable commercial,Actif
+64,Sassi,Marwen,M,2018-06-25,14,Agence Jendouba,Jendouba,1726,0.084,33475,Responsable commercial,Actif
+65,Jaziri,Anis,M,2009-08-03,10,Agence Kairouan,Kairouan,2509,0.066,37808,Agent commercial,Actif
+66,Trabelsi,Rami,M,2017-06-18,9,Agence Gafsa,Gafsa,1947,0.058,20499,Conseiller,Actif
+67,Saidi,Riadh,M,2023-07-23,8,Agence Gabes,Gabes,2471,0.07,32812,Agent commercial,Actif
+68,Ferjani,Oussama,M,2013-09-09,7,Agence Monastir,Monastir,2917,0.057,39388,Chargé de clientèle,Actif
+69,Masmoudi,Khalil,M,2011-09-15,10,Agence Kairouan,Kairouan,1596,0.082,45198,Agent commercial,Actif
+70,Saad,Chaima,F,2008-06-12,2,Agence Ariana,Ariana,2093,0.078,38274,Conseiller,Actif
+71,Nasri,Sami,M,2015-03-03,15,Agence Kasserine,Kasserine,2519,0.082,34787,Chargé de clientèle,Actif
+72,Masmoudi,Selma,F,2020-12-28,6,Agence Bizerte,Bizerte,1852,0.053,46695,Agent commercial,Actif
+73,Saad,Hichem,M,2020-08-01,15,Agence Kasserine,Kasserine,1334,0.049,38043,Agent commercial,Actif
+74,Mansouri,Mouna,F,2011-01-21,8,Agence Gabes,Gabes,2068,0.066,36136,Agent commercial,Actif
+75,Saidi,Mehdi,M,2012-07-07,14,Agence Jendouba,Jendouba,1924,0.052,44399,Agent commercial,Actif
+76,Brahim,Riadh,M,2010-10-18,3,Agence Sousse Littoral,Sousse,2748,0.061,45708,Responsable commercial,Actif
+77,Ben Youssef,Mehdi,M,2023-01-12,15,Agence Kasserine,Kasserine,2148,0.058,32181,Chargé de clientèle,Actif
+78,Ben Youssef,Sarra,F,2024-12-02,5,Agence Nabeul,Nabeul,2064,0.047,34396,Agent commercial,Actif
+79,Trabelsi,Ines,F,2012-09-06,16,Agence Medenine,Medenine,2093,0.088,22828,Conseiller,Actif
+80,Ferjani,Rami,M,2024-04-25,2,Agence Ariana,Ariana,1864,0.077,40929,Agent commercial,Actif
+81,Nasri,Amel,F,2009-06-04,13,Agence Mahdia,Mahdia,2284,0.092,30105,Responsable commercial,Actif
+82,Masmoudi,Nesrine,F,2010-08-23,2,Agence Ariana,Ariana,2737,0.086,38807,Chargé de clientèle,Actif
+83,Dridi,Farouk,M,2008-06-05,13,Agence Mahdia,Mahdia,2605,0.066,38523,Conseiller,Actif
+84,Boughattas,Mouna,F,2018-02-01,6,Agence Bizerte,Bizerte,2300,0.076,39479,Conseiller,Actif
+85,Saad,Marwen,M,2024-12-10,13,Agence Mahdia,Mahdia,2716,0.07,45678,Agent commercial,Actif
+86,Haddad,Hichem,M,2023-04-25,13,Agence Mahdia,Mahdia,1960,0.057,50895,Conseiller,Actif
+87,Ben Salah,Rami,M,2018-12-04,17,Agence Tataouine,Tataouine,2361,0.072,30065,Agent commercial,Actif
+88,Brahim,Nassim,M,2015-06-27,1,Agence Tunis Centre,Tunis,2452,0.05,48383,Agent commercial,Actif
+89,Jemai,Nesrine,F,2015-10-23,6,Agence Bizerte,Bizerte,2042,0.058,37910,Agent commercial,Actif
+90,Zouari,Hanen,F,2014-06-30,18,Agence Sidi Bouzid,Sidi Bouzid,1907,0.046,23864,Chargé de clientèle,Actif
+91,Brahim,Moez,M,2025-07-06,8,Agence Gabes,Gabes,1864,0.07,45273,Responsable commercial,Actif
+92,Saad,Aicha,F,2014-07-31,9,Agence Gafsa,Gafsa,2459,0.067,26417,Conseiller,Actif
+93,Saidi,Marwa,F,2017-02-12,18,Agence Sidi Bouzid,Sidi Bouzid,2194,0.05,37093,Responsable commercial,Actif
+94,Khalfallah,Seif,M,2024-11-13,9,Agence Gafsa,Gafsa,1449,0.055,29403,Responsable commercial,Actif
+95,Ben Amor,Sofiene,M,2009-01-26,4,Agence Sfax Nord,Sfax,2243,0.053,45442,Responsable commercial,Actif
+96,Bouzid,Ikram,F,2015-09-09,5,Agence Nabeul,Nabeul,1556,0.074,42128,Chargé de clientèle,Actif
+97,Rached,Farouk,M,2016-12-22,11,Agence Ben Arous,Ben Arous,2587,0.07,40782,Agent commercial,Actif
+98,Slama,Wassim,M,2025-07-06,18,Agence Sidi Bouzid,Sidi Bouzid,1505,0.046,28586,Conseiller,Actif
+99,Aoun,Firas,M,2020-05-13,14,Agence Jendouba,Jendouba,2206,0.051,38357,Conseiller,Actif
+100,Mansour,Ahmed,M,2021-07-30,1,Agence Tunis Centre,Tunis,2619,0.084,45661,Conseiller,Actif
+101,Trabelsi,Hichem,M,2009-06-21,5,Agence Nabeul,Nabeul,1912,0.052,31187,Conseiller,Actif
+102,Aoun,Moez,M,2021-06-15,13,Agence Mahdia,Mahdia,1967,0.077,34127,Agent commercial,Actif
+103,Dridi,Saber,M,2016-01-12,12,Agence Manouba,Manouba,1384,0.079,38439,Chargé de clientèle,Actif
+104,Saidi,Amel,F,2009-03-02,1,Agence Tunis Centre,Tunis,2560,0.084,48917,Responsable commercial,Actif
+105,Mansour,Riadh,M,2015-06-09,11,Agence Ben Arous,Ben Arous,2110,0.058,37681,Chargé de clientèle,Actif
+106,Ben Amor,Nassim,M,2014-05-24,10,Agence Kairouan,Kairouan,2010,0.058,38327,Conseiller,Actif
+107,Boughattas,Chaima,F,2015-09-15,1,Agence Tunis Centre,Tunis,2963,0.068,49493,Responsable commercial,Actif
+108,Ben Salah,Noura,F,2015-11-09,1,Agence Tunis Centre,Tunis,2954,0.093,50455,Conseiller,Actif
+109,Saidi,Firas,M,2019-05-22,8,Agence Gabes,Gabes,1989,0.069,33017,Conseiller,Actif
+110,Khalfallah,Ikram,F,2008-01-08,17,Agence Tataouine,Tataouine,1548,0.076,41018,Conseiller,Actif
+111,Baccouche,Rami,M,2024-10-25,18,Agence Sidi Bouzid,Sidi Bouzid,1364,0.066,27463,Responsable commercial,Actif
+112,Haddad,Ines,F,2014-07-15,12,Agence Manouba,Manouba,2047,0.113,33487,Conseiller,Actif
+113,Ferjani,Farouk,M,2024-12-10,10,Agence Kairouan,Kairouan,2373,0.087,35495,Conseiller,Actif
+114,Saad,Khalil,M,2021-04-07,9,Agence Gafsa,Gafsa,1949,0.04,15615,Agent commercial,Actif
+115,Sassi,Hamza,M,2012-04-10,2,Agence Ariana,Ariana,1761,0.081,34627,Chargé de clientèle,Actif
+116,Haddad,Meriem,F,2023-09-13,7,Agence Monastir,Monastir,2473,0.069,34262,Chargé de clientèle,Actif
+117,Ben Youssef,Yassine,M,2015-06-26,8,Agence Gabes,Gabes,2092,0.056,36281,Agent commercial,Actif
+118,Jaziri,Hichem,M,2012-03-31,8,Agence Gabes,Gabes,2247,0.102,28681,Responsable commercial,Actif
+119,Zouari,Sofiene,M,2011-06-21,15,Agence Kasserine,Kasserine,2825,0.073,27982,Agent commercial,Actif
+120,Mansouri,Meriem,F,2025-08-16,5,Agence Nabeul,Nabeul,2221,0.078,40509,Agent commercial,Actif
+121,Ben Youssef,Noura,F,2010-06-01,8,Agence Gabes,Gabes,1984,0.068,33558,Agent commercial,Actif
+122,Gharbi,Aymen,M,2019-09-21,7,Agence Monastir,Monastir,1735,0.05,33853,Responsable commercial,Actif
+123,Haddad,Salma,F,2021-04-25,4,Agence Sfax Nord,Sfax,2075,0.086,36364,Agent commercial,Actif
+124,Ben Amor,Sami,M,2017-05-10,3,Agence Sousse Littoral,Sousse,2864,0.087,54381,Conseiller,Actif
+125,Gharbi,Sofiene,M,2025-01-17,2,Agence Ariana,Ariana,2393,0.069,47792,Conseiller,Actif
+126,Hassen,Hela,F,2015-01-11,7,Agence Monastir,Monastir,1925,0.069,36061,Responsable commercial,Actif
+127,Haddad,Noura,F,2022-05-24,13,Agence Mahdia,Mahdia,2352,0.073,38843,Conseiller,Actif
+128,Khalfallah,Fatma,F,2020-04-09,7,Agence Monastir,Monastir,2559,0.063,31784,Agent commercial,Actif
+129,Bouzid,Firas,M,2010-08-06,6,Agence Bizerte,Bizerte,2279,0.059,40038,Chargé de clientèle,Actif
+130,Saad,Amine,M,2009-05-29,14,Agence Jendouba,Jendouba,1380,0.078,29056,Conseiller,Actif
+131,Nasri,Sonia,F,2025-03-23,10,Agence Kairouan,Kairouan,1854,0.067,40933,Agent commercial,Actif
+132,Khalfallah,Walid,M,2010-05-07,15,Agence Kasserine,Kasserine,2588,0.07,29927,Chargé de clientèle,Actif
+133,Kefi,Marwen,M,2011-04-06,12,Agence Manouba,Manouba,2068,0.059,31814,Agent commercial,Actif
+134,Baccouche,Ahmed,M,2025-07-10,5,Agence Nabeul,Nabeul,1980,0.057,30777,Responsable commercial,Actif
+135,Mansour,Rami,M,2018-10-18,1,Agence Tunis Centre,Tunis,3055,0.093,46304,Agent commercial,Actif
+136,Hassen,Ines,F,2012-12-19,14,Agence Jendouba,Jendouba,2119,0.078,19927,Responsable commercial,Actif
+137,Brahim,Walid,M,2024-05-09,1,Agence Tunis Centre,Tunis,2747,0.085,47093,Responsable commercial,Actif
+138,Cherif,Asma,F,2021-04-10,8,Agence Gabes,Gabes,1957,0.08,46834,Chargé de clientèle,Actif
+139,Masmoudi,Mohamed,M,2009-07-17,10,Agence Kairouan,Kairouan,2016,0.088,33059,Agent commercial,Actif
+140,Baccouche,Nesrine,F,2024-07-25,7,Agence Monastir,Monastir,2353,0.097,31062,Chargé de clientèle,Actif
+141,Trabelsi,Hichem,M,2022-07-26,15,Agence Kasserine,Kasserine,1781,0.062,38969,Responsable commercial,Actif
+142,Jaziri,Nassim,M,2019-10-21,8,Agence Gabes,Gabes,1200,0.102,36701,Conseiller,Actif
+143,Mansour,Khaoula,F,2012-11-06,6,Agence Bizerte,Bizerte,2052,0.066,41925,Responsable commercial,Actif
+144,Mansouri,Hamza,M,2015-12-01,16,Agence Medenine,Medenine,2801,0.06,27879,Responsable commercial,Actif
+145,Mansouri,Noura,F,2017-11-10,5,Agence Nabeul,Nabeul,1698,0.06,34673,Chargé de clientèle,Actif
+146,Bouzid,Hamza,M,2019-07-13,4,Agence Sfax Nord,Sfax,3120,0.058,53491,Responsable commercial,Actif
+147,Ben Youssef,Lamia,F,2018-02-15,5,Agence Nabeul,Nabeul,1796,0.101,39136,Conseiller,Actif
+148,Trabelsi,Wassim,M,2018-01-23,12,Agence Manouba,Manouba,2001,0.073,30462,Responsable commercial,Actif
+149,Khalfallah,Rami,M,2008-04-29,12,Agence Manouba,Manouba,2251,0.083,32725,Agent commercial,Actif
+150,Brahim,Rami,M,2012-02-15,1,Agence Tunis Centre,Tunis,2978,0.074,39554,Responsable commercial,Actif
+151,Jaziri,Noura,F,2011-12-13,18,Agence Sidi Bouzid,Sidi Bouzid,1867,0.071,38633,Conseiller,Actif
+152,Masmoudi,Firas,M,2013-05-31,16,Agence Medenine,Medenine,2401,0.063,29366,Responsable commercial,Actif
+153,Rached,Walid,M,2012-03-27,5,Agence Nabeul,Nabeul,2196,0.056,32929,Responsable commercial,Actif
+154,Slama,Hamza,M,2015-12-30,5,Agence Nabeul,Nabeul,1898,0.078,37725,Agent commercial,Actif
+155,Saad,Hichem,M,2015-06-30,5,Agence Nabeul,Nabeul,2367,0.081,38738,Conseiller,Actif
+156,Trabelsi,Hamza,M,2020-03-13,17,Agence Tataouine,Tataouine,2196,0.074,28317,Conseiller,Actif
+157,Haddad,Mehdi,M,2021-09-03,7,Agence Monastir,Monastir,2027,0.07,31467,Responsable commercial,Actif
+158,Jaziri,Olfa,F,2020-09-26,2,Agence Ariana,Ariana,2433,0.08,40722,Conseiller,Actif
+159,Mokhtar,Marwa,F,2016-08-26,13,Agence Mahdia,Mahdia,1516,0.043,40602,Responsable commercial,Actif
+160,Dridi,Maher,M,2025-12-03,4,Agence Sfax Nord,Sfax,2567,0.05,49074,Conseiller,Actif
+161,Baccouche,Sami,M,2019-08-26,13,Agence Mahdia,Mahdia,2617,0.049,44176,Conseiller,Actif
+162,Jaziri,Chaima,F,2008-02-05,16,Agence Medenine,Medenine,1854,0.062,27998,Responsable commercial,Actif
+163,Trabelsi,Amine,M,2013-10-24,3,Agence Sousse Littoral,Sousse,3047,0.069,43732,Agent commercial,Actif
+164,Zouari,Aymen,M,2012-07-05,12,Agence Manouba,Manouba,2163,0.059,40805,Agent commercial,Actif
+165,Aoun,Amel,F,2023-07-04,6,Agence Bizerte,Bizerte,2436,0.068,34451,Chargé de clientèle,Actif
+166,Sassi,Sarra,F,2017-03-14,8,Agence Gabes,Gabes,1978,0.07,33510,Responsable commercial,Actif
+167,Mansour,Riadh,M,2025-08-05,9,Agence Gafsa,Gafsa,2030,0.051,32520,Chargé de clientèle,Actif
+168,Saidi,Leila,F,2011-01-06,14,Agence Jendouba,Jendouba,1603,0.074,24821,Chargé de clientèle,Actif
+169,Kefi,Nesrine,F,2013-02-19,10,Agence Kairouan,Kairouan,1351,0.09,34522,Agent commercial,Actif
+170,Brahim,Saber,M,2024-03-14,10,Agence Kairouan,Kairouan,2523,0.064,47319,Agent commercial,Actif
+171,Boughattas,Moez,M,2014-09-24,6,Agence Bizerte,Bizerte,2518,0.075,42577,Agent commercial,Actif
+172,Boughattas,Farouk,M,2021-08-29,1,Agence Tunis Centre,Tunis,2541,0.092,52495,Responsable commercial,Actif
+173,Kefi,Sofiene,M,2018-09-11,18,Agence Sidi Bouzid,Sidi Bouzid,2018,0.063,22894,Conseiller,Actif
+174,Zouari,Asma,F,2025-09-10,16,Agence Medenine,Medenine,1912,0.059,32319,Responsable commercial,Actif
+175,Mansouri,Ahmed,M,2010-10-15,6,Agence Bizerte,Bizerte,1687,0.056,34238,Responsable commercial,Actif
+176,Mbarek,Asma,F,2008-09-11,17,Agence Tataouine,Tataouine,1964,0.075,31591,Agent commercial,Actif
+177,Mansouri,Nassim,M,2021-03-07,15,Agence Kasserine,Kasserine,1529,0.057,23396,Responsable commercial,Actif
+178,Nasri,Noura,F,2012-05-03,4,Agence Sfax Nord,Sfax,2010,0.047,42814,Agent commercial,Actif
+179,Boughattas,Wassim,M,2025-06-29,8,Agence Gabes,Gabes,2049,0.06,32675,Agent commercial,Actif
+180,Masmoudi,Mehdi,M,2024-06-01,2,Agence Ariana,Ariana,2370,0.093,43526,Conseiller,Actif
+181,Jaziri,Meriem,F,2015-09-04,7,Agence Monastir,Monastir,1997,0.08,34249,Responsable commercial,Actif
+182,Ferjani,Oussama,M,2018-10-03,13,Agence Mahdia,Mahdia,1846,0.086,32043,Conseiller,Actif
+183,Mokhtar,Hanen,F,2012-05-05,1,Agence Tunis Centre,Tunis,2419,0.099,45425,Chargé de clientèle,Actif
+184,Dridi,Hamza,M,2014-08-17,16,Agence Medenine,Medenine,1720,0.082,35087,Responsable commercial,Actif
+185,Mansour,Aida,F,2024-01-03,6,Agence Bizerte,Bizerte,1200,0.076,29287,Conseiller,Actif
+186,Khelifi,Rami,M,2019-03-03,8,Agence Gabes,Gabes,1899,0.055,39917,Responsable commercial,Actif
+187,Jemai,Khalil,M,2019-11-30,6,Agence Bizerte,Bizerte,1598,0.068,32244,Responsable commercial,Actif
+188,Mansouri,Hanen,F,2024-09-04,16,Agence Medenine,Medenine,1372,0.082,34151,Chargé de clientèle,Actif
+189,Jemai,Salma,F,2017-12-29,12,Agence Manouba,Manouba,2526,0.069,21300,Conseiller,Actif
+190,Zouari,Amine,M,2020-04-05,10,Agence Kairouan,Kairouan,1696,0.08,34107,Agent commercial,Actif
+191,Zouari,Firas,M,2024-12-14,5,Agence Nabeul,Nabeul,1677,0.064,34096,Responsable commercial,Actif
+192,Bouzid,Salma,F,2013-09-02,3,Agence Sousse Littoral,Sousse,3307,0.056,40353,Agent commercial,Actif
+193,Mansour,Asma,F,2011-05-02,16,Agence Medenine,Medenine,1844,0.076,28020,Responsable commercial,Actif
+194,Ben Salah,Wafa,F,2011-01-08,11,Agence Ben Arous,Ben Arous,2683,0.073,44783,Responsable commercial,Actif
+195,Ben Youssef,Wassim,M,2013-02-10,12,Agence Manouba,Manouba,1999,0.087,39235,Conseiller,Actif
+196,Khalfallah,Mourad,M,2013-12-10,14,Agence Jendouba,Jendouba,2266,0.071,16740,Chargé de clientèle,Actif
+197,Jemai,Nadia,F,2015-06-27,3,Agence Sousse Littoral,Sousse,2763,0.065,38811,Conseiller,Actif
+198,Brahim,Amine,M,2025-06-26,6,Agence Bizerte,Bizerte,2366,0.074,34836,Responsable commercial,Actif
+199,Saad,Mourad,M,2021-09-07,11,Agence Ben Arous,Ben Arous,1944,0.056,42170,Conseiller,Actif
+200,Chebbi,Mehdi,M,2013-08-12,11,Agence Ben Arous,Ben Arous,2577,0.057,33596,Chargé de clientèle,Actif
+201,Ben Youssef,Sami,M,2019-09-09,3,Agence Sousse Littoral,Sousse,2586,0.066,48942,Conseiller,Actif
+202,Boughattas,Maya,F,2012-12-18,12,Agence Manouba,Manouba,2156,0.066,33663,Responsable commercial,Actif
+203,Masmoudi,Yassine,M,2012-09-14,12,Agence Manouba,Manouba,2201,0.063,37195,Responsable commercial,Actif
+204,Gharbi,Mohamed,M,2023-09-15,15,Agence Kasserine,Kasserine,2127,0.063,37526,Agent commercial,Actif
+205,Aoun,Fatma,F,2010-11-23,14,Agence Jendouba,Jendouba,2392,0.054,30417,Chargé de clientèle,Actif
+206,Ben Youssef,Mehdi,M,2024-06-13,10,Agence Kairouan,Kairouan,1873,0.064,32151,Chargé de clientèle,Actif
+207,Ferjani,Rami,M,2018-07-30,13,Agence Mahdia,Mahdia,2069,0.092,40402,Conseiller,Actif
+208,Aoun,Saber,M,2014-01-29,11,Agence Ben Arous,Ben Arous,1876,0.102,46953,Chargé de clientèle,Actif
+209,Zouari,Bilel,M,2022-01-22,12,Agence Manouba,Manouba,3152,0.064,30261,Agent commercial,Actif
+210,Jaziri,Aicha,F,2009-11-30,10,Agence Kairouan,Kairouan,1332,0.054,29903,Agent commercial,Actif
+211,Sassi,Nour,F,2009-01-08,3,Agence Sousse Littoral,Sousse,2557,0.048,51995,Conseiller,Actif
+212,Kefi,Noura,F,2022-01-14,8,Agence Gabes,Gabes,2660,0.064,33266,Responsable commercial,Actif
+213,Brahim,Riadh,M,2019-12-31,6,Agence Bizerte,Bizerte,2672,0.048,39710,Conseiller,Actif
+214,Slama,Dorra,F,2021-07-30,8,Agence Gabes,Gabes,2126,0.051,33816,Agent commercial,Actif
+215,Brahim,Hanen,F,2023-08-05,15,Agence Kasserine,Kasserine,1753,0.068,32228,Agent commercial,Actif
+216,Chebbi,Aymen,M,2011-05-03,3,Agence Sousse Littoral,Sousse,2588,0.04,42924,Agent commercial,Actif
+217,Mansour,Noura,F,2014-01-18,2,Agence Ariana,Ariana,2407,0.071,38751,Responsable commercial,Actif
+218,Ferjani,Hamza,M,2025-09-22,8,Agence Gabes,Gabes,1824,0.073,30372,Responsable commercial,Actif
+219,Jaziri,Wafa,F,2019-02-27,9,Agence Gafsa,Gafsa,1723,0.076,40989,Chargé de clientèle,Actif
+220,Mansour,Anis,M,2009-09-03,13,Agence Mahdia,Mahdia,1993,0.069,30451,Responsable commercial,Actif
+221,Ben Youssef,Nour,F,2019-02-19,10,Agence Kairouan,Kairouan,2071,0.09,20565,Responsable commercial,Actif
+222,Rached,Mehdi,M,2009-08-03,14,Agence Jendouba,Jendouba,1715,0.059,42694,Conseiller,Actif
+223,Khalfallah,Oussama,M,2023-11-09,5,Agence Nabeul,Nabeul,1529,0.059,37633,Conseiller,Actif
+224,Ben Amor,Mohamed,M,2023-02-20,6,Agence Bizerte,Bizerte,2500,0.1,38467,Agent commercial,Actif
+225,Gharbi,Amine,M,2019-06-15,4,Agence Sfax Nord,Sfax,3093,0.067,46931,Responsable commercial,Actif
+226,Trabelsi,Meriem,F,2014-02-13,4,Agence Sfax Nord,Sfax,2668,0.101,55575,Responsable commercial,Actif
+227,Slama,Yassine,M,2023-03-03,8,Agence Gabes,Gabes,2101,0.094,30980,Chargé de clientèle,Actif
+228,Slama,Mourad,M,2015-11-29,5,Agence Nabeul,Nabeul,2936,0.04,39685,Responsable commercial,Actif
+229,Bouzid,Rami,M,2023-08-24,3,Agence Sousse Littoral,Sousse,2104,0.075,38066,Chargé de clientèle,Actif
+230,Mbarek,Mehdi,M,2018-03-14,15,Agence Kasserine,Kasserine,1411,0.073,31105,Conseiller,Actif
+231,Mansour,Nassim,M,2020-05-14,10,Agence Kairouan,Kairouan,1569,0.072,33561,Responsable commercial,Actif
+232,Sassi,Wassim,M,2017-10-07,14,Agence Jendouba,Jendouba,2058,0.07,31891,Responsable commercial,Actif
+233,Haddad,Mohamed,M,2025-05-31,17,Agence Tataouine,Tataouine,1645,0.075,17092,Conseiller,Actif
+234,Boughattas,Oussama,M,2010-05-09,5,Agence Nabeul,Nabeul,1865,0.053,46352,Chargé de clientèle,Actif
+235,Nasri,Meriem,F,2021-08-12,15,Agence Kasserine,Kasserine,1838,0.065,31147,Conseiller,Actif
+236,Jaziri,Khalil,M,2010-01-16,2,Agence Ariana,Ariana,2628,0.08,46603,Conseiller,Actif
+237,Boughattas,Oussama,M,2010-10-29,17,Agence Tataouine,Tataouine,1613,0.055,11785,Responsable commercial,Actif
+238,Jaziri,Moez,M,2013-07-19,8,Agence Gabes,Gabes,1579,0.04,34541,Conseiller,Actif
+239,Cherif,Marwen,M,2023-06-28,10,Agence Kairouan,Kairouan,1663,0.048,19536,Chargé de clientèle,Actif
+240,Hassen,Khalil,M,2010-08-07,7,Agence Monastir,Monastir,1757,0.078,39918,Responsable commercial,Actif
+241,Dridi,Khalil,M,2015-02-13,10,Agence Kairouan,Kairouan,2095,0.07,37270,Chargé de clientèle,Actif
+242,Kefi,Noura,F,2019-02-26,16,Agence Medenine,Medenine,1797,0.074,37283,Responsable commercial,Actif
+243,Ben Amor,Ahmed,M,2017-08-05,3,Agence Sousse Littoral,Sousse,2499,0.097,40545,Chargé de clientèle,Actif
+244,Kefi,Moez,M,2019-09-18,2,Agence Ariana,Ariana,2165,0.08,43864,Chargé de clientèle,Actif
+245,Chebbi,Mourad,M,2023-11-25,10,Agence Kairouan,Kairouan,1647,0.068,34300,Responsable commercial,Actif
+246,Boukhris,Wassim,M,2016-05-24,17,Agence Tataouine,Tataouine,2612,0.055,23938,Conseiller,Actif
+247,Hassen,Mehdi,M,2018-12-14,10,Agence Kairouan,Kairouan,2126,0.071,29517,Conseiller,Actif
+248,Sassi,Kais,M,2018-12-16,6,Agence Bizerte,Bizerte,2848,0.084,37286,Agent commercial,Actif
+249,Mokhtar,Nour,F,2023-12-04,18,Agence Sidi Bouzid,Sidi Bouzid,2030,0.077,23955,Conseiller,Actif
+250,Haddad,Nassim,M,2008-02-15,2,Agence Ariana,Ariana,1955,0.086,44294,Conseiller,Actif

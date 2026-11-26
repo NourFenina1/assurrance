@@ -1,0 +1,9 @@
+﻿ProduitKey,Produit,Famille,PrimeBaseAnnuelle,IndiceRisque,MargeCible
+1,Assurance Auto,Auto,1650,0.33,0.21
+2,Assurance Santé,Sante,1350,0.4,0.18
+3,Assurance Habitation,Habitation,980,0.25,0.14
+4,Assurance Vie,Vie,4200,0.14,0.1
+5,Assurance Voyage,Voyage,420,0.09,0.11
+6,Assurance Professionnelle,Professionnelle,3300,0.2,0.17
+7,Assurance Agricole,Agricole,2900,0.18,0.16
+8,Assurance Multirisque,Multirisque,5600,0.15,0.19

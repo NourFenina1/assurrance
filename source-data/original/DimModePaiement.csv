@@ -1,0 +1,6 @@
+﻿ModePaiementKey,ModePaiement,Canal
+1,Especes,Agence
+2,Carte Bancaire,En ligne
+3,Virement,Banque
+4,Cheque,Agence
+5,Prelevement,Automatique
